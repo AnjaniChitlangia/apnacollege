@@ -1,9 +1,11 @@
-h1{
-    color:red;
+*{
+    color:green;
+    background-color:lightgray;
 }
-p{
-    color:blueviolet;
+h1{
+    color:blue;
 }
 button{
-    background-color: lightblue;
+    color:brown;
+    background-color:yellow;
 }
