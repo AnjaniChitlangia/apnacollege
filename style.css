@@ -1,11 +1,23 @@
 *{
-    color:green;
+    color:black;
     background-color:lightgray;
-}
-h1{
-    color:blue;
 }
 button{
     color:brown;
     background-color:yellow;
+}
+ #HeadingOne{
+    color:blue;
+    background-color:lightgreen;
+}
+.myClass{
+    color:orange;
+    background-color:lightblue;
+}
+p{
+    text-align:right;
+}
+/* here we can do it as center , left , right  */
+h1{
+    text-align:center;
 }
